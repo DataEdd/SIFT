@@ -1,0 +1,75 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files
+*.pkl
+
+# Temp scripts
+test_resolution_only.py
+generate_hero_real.py
+generate_pipeline_real.py
+
+# Images (allow showcase/)
+*.png
+*.jpg
+*.jpeg
+!showcase/plate_detection.png
+!showcase/pipeline.png
+!showcase/config_comparison.png
+!showcase/gaussian_pyramid.png
+!showcase/dog_pyramid.png
+!showcase/keypoints.png
+!showcase/hero_matching.png
+!showcase/pipeline_real.png
+!tester/sudoku_example_1.jpeg
+!tester/empty_sudoku.png
+
+# Temp showcase files (keep only curated ones)
+showcase/WhatsApp*
+showcase/hero_real.png
+showcase/keypoints_real_*.png
+showcase/plate_no_ransac.png
+showcase/plate_detection_crop.png
+showcase/sudoku_detected.png
